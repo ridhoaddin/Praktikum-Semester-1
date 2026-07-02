@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Barang</title>
+</head>
+<body>
+    <fieldset>
+
+     <form action="" methot="post">
+    <nav >
+      <div class="container">
+        <nav class="navbar">
+            <ul>
+                <li><a href="home">Home</a></li>
+                <li><a href="generate">Generate Link</a></li>
+                <li><a href="history">Transaction History</a></li>
+                <li><a href="policy">Policy</a></li>
+                <li><a href="logout">Logout</a></li>
+           
+            </ul>
+      </div>
+    </nav>
+
+     <div class="main-content">
+        <div class="left-panel">
+             <div class="image-placeholder"></div>
+             <button type="button" class="btn btn-upload">Upload Picture</button>
+         </div>
+     </div>
+
+     <div class="right-panel">
+        <form action="#" method="post">
+            <div class="form-group">
+            <label for="title">Title Here:</label>
+        <input type="text" id="title" name="title" >
+     </div>
+
+     <div class="form-group">
+        <label>Description:</label>
+        <div class="description-group">
+             <div>
+                <label for="year">Year:</label>
+                <input type="text" id="year" name="year">
+            </div>
+            <div>
+                <label for="model">Model:</label>
+                <input type="text" id="model" name="model">
+            </div>
+            <div>
+                <label for="condition">Condition:</label>
+                 <input type="text" id="condition" name="condition">
+            </div>
+        </div>
+     </div>
+
+     <div class="form-group">
+        <label for="account-number">Account Number:</label>
+        <input type="text" id="account-number" name="account-number">
+     </div>
+    
+     <div class="form-group">
+        <label for="bank">Bank:</label>
+        <select id="bank" name="bank">
+            <option value="hsbc" selected>HSBC</option>
+            <option value="bca">BCA</option>
+            <option value="mandiri">Mandiri</option>
+            <option value="bri">BRI</option>
+            <option value="btn">BTN</option>
+        </select>
+     </div>
+
+     <div class="form-group">
+        <label for="account-holder">Account Holder:</label>
+        <input type="text" id="account-holder" name="account-holder">
+     </div>
+
+     <div class="form-group">
+        <label for="transaction">Transaction:</label>
+        <select id="transaction" name="transaction">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+        <span class="transaction-note">* if the transaction is for 3 person, choose 3 from the drop-down list</span>
+     </div>
+
+     <div class="checkbox-group">
+         <input type="checkbox" id="send-mobile" name="send-mobile">
+         <label for="send-mobile">Send to Mobile Phone</label>
+     </div>
+     <div class="checkbox-group">
+         <input type="checkbox" id="send-email" name="send-email">
+         <label for="send-email">Send to Email</label>
+     </div>
+
+     <div class="form-group">
+         <label for="mobile-phone">Send to Mobile Phone:</label>
+         <input type="text" id="mobile-phone" name="mobile-phone">
+     </div>
+
+     <div class="form-group">
+         <label for="email">Send to Email:</label>
+         <input type="text" id="email" name="email">
+     </div>
+     <br><br>
+     <button type="submit"><a href="Tugas2b.html">Order Now</a></button>
+    
+    </fieldset>
+
+    </form>
+
+</body>
+</html>
