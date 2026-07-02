@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Login</title>
+    <link rel="stylesheet" href="login1.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>LOGIN</h2>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required> 
+                </div>
+            <div class="input-group">
+                <label for="password">Kata Sandi:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Masuk</button>
+            <p id="message" class="message"></p>
+        </form>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    const loginForm = document.getElementById('loginForm');
+    const messageElement = document.getElementById('message');
+
+    const VALID_EMAIL = 'admin@gmail.com';
+    const VALID_PASSWORD = 'admin123';
+
+    loginForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const emailInput = document.getElementById('email').value;
+        const passwordInput = document.getElementById('password').value;
+
+        messageElement.textContent = '';
+        messageElement.className = 'message';
+
+        if (emailInput === VALID_EMAIL && passwordInput === VALID_PASSWORD) {
+            
+            messageElement.classList.add('success');
+            messageElement.textContent = 'Login Berhasil!';
+
+            setTimeout(() => {
+                window.location.href = 'dashboard.html'; 
+            }, 500); 
+
+        } else {
+
+            messageElement.classList.add('error');
+            messageElement.textContent = 'Email atau Kata Sandi Anda salah!';
+        }
+    });
+});
+    </script>
+</body>
+</html>

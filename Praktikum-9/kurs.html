@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form style="background-color: pink;">
+        <fieldset>
+            <legend>Kurs Rupiah Ke Mata Uang Asing</legend>
+                <table border="1">
+                    <thead>
+                        <th>Masukkan NIlai</th>
+                        <th>Valas</th>
+                        <th>Nilai Rupiah</th>
+                    </thead>
+                    <tbody>
+                        <td><input type="number" id="uang"></td>
+                            <td>
+                                <select id="Pilih">
+                                    <option>Pilih</option>
+                                    <option value="usd">Dollar US</option>
+                                    <option value="sd">Dollar Singapure</option>
+                                    <option value="rm">Ringgit Malaysia</option>
+                                    <option value="yen">Yen Jepang</option>
+                                    <option value="eu">Euro</option>
+                                    <option value="riyal">Riyal Saudi Arabia</option>
+                                </select>
+                            </td>
+                            <td><input type="number" id="konversi"></td>
+                    </tbody>
+                </table>
+            </legend>
+        </fieldset>
+    </form>
+
+    <script>
+        let pilih = document.getElementById("Pilih");
+
+        pilih.onchange = function(){
+            let uang = document.getElementById("uang").value;
+
+            if (pilih.value == "usd"){
+                document.getElementById("konversi").value = uang * 16631;
+            } else if (pilih.value == "sd"){
+                document.getElementById("konversi").value = uang * 12832;
+            } else if (pilih.value == "rm"){
+                document.getElementById("konversi").value = uang * 4431;
+            } else if (pilih.value == "yen"){
+                document.getElementById("konversi").value = uang * 106;
+            } else if (pilih.value == "eu"){
+                document.getElementById("konversi").value = uang * 19357;
+            } else if (pilih.value == "riyal"){
+                document.getElementById("konversi").value = uang * 4431 ;
+            } else {
+                document.getElementById("konversi").value = 0;
+            }
+        }
+    </script>
+</body>
+</html>
